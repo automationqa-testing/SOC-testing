@@ -1,0 +1,2 @@
+# Coverage-preview fixture only. No planted vulnerabilities.
+pytest>=8.0
