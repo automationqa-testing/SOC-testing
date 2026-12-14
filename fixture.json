@@ -1,0 +1,7 @@
+{
+  "jira": "TP-6713",
+  "branches": {
+    "TP-6713-SOC-1": "zero merged PRs into main — expect change control N/A",
+    "TP-6713-SOC-2": "merge branch to main without review — expect change control score 0"
+  }
+}
