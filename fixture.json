@@ -1,7 +1,9 @@
 {
   "jira": "TP-6713",
+  "default_branch_soc1": "TP-6713-SOC-1",
+  "default_branch_soc2": "main",
   "branches": {
-    "TP-6713-SOC-1": "zero merged PRs into main — expect change control N/A",
-    "TP-6713-SOC-2": "merge branch to main without review — expect change control score 0"
+    "TP-6713-SOC-1": "set as GitHub default; zero merged PRs into this branch — expect change control N/A",
+    "main": "set as GitHub default; PR #1 merged without review — expect change control score 0"
   }
 }
